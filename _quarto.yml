@@ -29,6 +29,11 @@ website:
             text: Run Runaway
           - href: The_Parting_Glass.qmd
             text: The Parting Glass
+          - href: Irish_Rover.qmd
+            text: Irish Rover
+          - href: Ramblin_Rover.qmd
+            text: Ramblin Rover
+
 
 format:
   html:
