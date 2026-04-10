@@ -1,19 +1,30 @@
 ---
 title: "Brackish Sessions"
 ---
-![Typical Thursday night](images/winter_jam.jpg)
-
 We're not salty, but we're not fresh either. We are **Brackish**!
 
-"Brackish" sums up our sessions. We're not pros, but not beginners either. We play new songs, but love the same songs loved by your grandparents. And like the sea, we always welcome new friends with their instruments and voices.
+"Brackish" sums up our sessions. No pros here, but we're not beginners. We play new songs, but love the same music enjoyed by your grandparents. And like the sea, we always welcome new friends with their instruments and voices.
 
-![St. Paddy's Day Session](images/St.Paddy's Day.jpg)
+We play the first Thursday of the month at Fricano's. We can play jigs and reels in the corner all night, but please shout out a bar song from our song menu! Then raise a glass and join us in song.
 
-We play the first Thursday of the month at Fracano's. We can play jigs and reels in the corner all night, but please request a bar song! Then raise a glass and join us in song.
-
-![Raise a Glass!](images/Raise_a_glass.jpeg)
 Songs we know are found in the top left menu
 
+## Gallery
 
+<div style="display:grid; grid-template-columns: 1fr 1fr 1fr; gap:12px; align-items:start;">
 
+  <img src="images/4th.jpeg" style="width:100%; display:block; border-radius:8px;">
+  <img src="images/IMG_2251.jpeg" style="width:100%; display:block; border-radius:8px;">
+  <img src="images/IMG_9203.jpeg" style="width:100%; display:block; border-radius:8px;">
 
+  <img src="images/Raise_a_glass.jpeg" style="width:100%; display:block; border-radius:8px;">
+  <img src="images/IMG_9207.jpeg" style="width:100%; display:block; border-radius:8px;">
+  <img src="images/team.jpeg" style="width:100%; display:block; border-radius:8px;">
+ 
+  
+   <img src="images/winter_jam.jpg" style="width:100%; display:block; border-radius:8px;">
+   <img src="images/Kevin.jpeg" style="width:100%; display:block; border-radius:8px;">
+   <img src="images/Jalyn.jpeg" style="width:100%; display:block; border-radius:8px;">
+   
+
+</div>
